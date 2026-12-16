@@ -17,6 +17,7 @@ public class Book {
         this.isbn = isbn.trim();
         this.title = title.trim();
         this.borrowed = false;
+        System.out.println("ciao");
     }
 
     public String getIsbn() {
